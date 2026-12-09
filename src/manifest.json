@@ -4,11 +4,11 @@
     "gecko": {
       "id": "tbsync@jobisoft.de",
       "strict_min_version": "153.0",
-      "strict_max_version": "161.*"
+      "strict_max_version": "162.*"
     }
   },
   "name": "TbSync Manager",
-  "version": "5.3.9.161",
+  "version": "5.3.9.162",
   "author": "John Bieling",
   "homepage_url": "https://github.com/jobisoft/TbSync",
   "default_locale": "en-US",
